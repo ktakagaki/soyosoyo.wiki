@@ -4,6 +4,7 @@ Generally:
 + better syntax for scientific computing, inspired by Mathematica
   (especially with good option handling)
   (no initial plan for sparse objects and streams, but syntax design should take into account)
+  (vectors/matrices of each type will be declared in separate classes, not generically, active interconversion is rare)
 + focus on immutable programming, but allowing for mutable for core, performance-critical functions
 + clear syntactical differentiation between immutable/mutable matrix and collections
   (+ - * /...     += -= *= /=... )
@@ -14,6 +15,8 @@ Generally:
 
 Programming:
 + performant, with transparent use of java primitives and underlying compiled classes
++ core classes in java (not Scala) with while loops and Array/ArrayBuffer backing to simplify primitive use and optimization
++ minimize generics and other smartness
 + focus on double, int/long, Complex
   (secondary focus with partial support on float/short for memory purposes for basic operations, binary, 
 + multiple wrapper representations best suited for specific backend libraries, accessible via common API
