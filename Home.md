@@ -1,17 +1,19 @@
 Welcome to the soyosoyo wiki!
 
 Generally:
-+ better syntax for scientific computing, inspired by Mathematica
-  (especially with good option handling)
-  (no initial plan for sparse objects and streams, but syntax design should take into account)
-  (vectors/matrices of each type will be declared in separate classes, not generically, active interconversion is rare)
-+ focus on immutable programming, but allowing for mutable for core, performance-critical functions
++ syntax tailored for scientific computing, inspired by Mathematica
+  - especially with good option handling
+  - extensive error checking and informative error messages, to facilitate REPL programming
+  - no initial plan for sparse objects and streams, but syntax design should take into account
+  - to simplify Java access and optimization, vectors/matrices of each type will be declared in separate classes, not generically. Active interconversion is rare in scientific computing
++ focus on immutable programming, but have mutable objects for core, performance-critical and big data functions
 + clear syntactical differentiation between immutable/mutable matrix and collections
   (+ - * /...     += -= *= /=... )
 + all symbolic syntax has typed equivalent (for java compatibility, especially)
-  (   x.addTo( y )
-+ ability to dig into source and optimize for each operation (core dependencies at 1st level copied as code)
-+ java compatible but also with scala niceties
+  (   x.addTo( y )  x += y )
++ ability to dig into source code within package, and optimize each operation 
+  (core dependencies at 1st level will be copied as code instead of maven imported)
++ java compatible but also possible to use scala niceties
 
 Programming:
 + performant, with transparent use of java primitives and underlying compiled classes
